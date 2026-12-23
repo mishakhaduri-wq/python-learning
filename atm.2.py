@@ -5,7 +5,7 @@ balance = 500
 while attempts > 0:
     user_pin = input("Enter pin: ")
     if user_pin == pin:
-        print("Acces granted")
+        print("Access granted")
 
         while True:
             choice = input("Choose operation: 1. balance  2. amount  3. deposit  4. exit: ")
@@ -31,7 +31,7 @@ while attempts > 0:
                 else:
                     print("Incorrect deposit, use 5 multipliers")
             elif choice == "4":
-                print("Goodbye !")
+                print("Goodbye!")
                 break
             else:
                 print("Incorrect choice, try again")
