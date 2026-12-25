@@ -43,7 +43,7 @@ while True:
                 
                 paid = int(
                     input(
-                        f"Total cost is {total_cost}, Enter payment: 5, 10 or 20 banknotes only: "
+                        f"Total cost is {total_cost} Gel, Enter payment: 5, 10 or 20 banknotes only: "
                     )
                 )
                 if paid == 5 or paid == 10 or paid == 20:
@@ -61,9 +61,9 @@ while True:
                 
                 
         if total_paid > total_cost:
-            print(f"Here is your change {total_paid - total_cost}")
+            print(f"Here is your change {total_paid - total_cost} Gel")
 
-        print("Payment complete enjoy movie")
+        print("Payment complete, enjoy the movie")
         seats -= count
         total_revenue += total_cost
 
@@ -72,7 +72,7 @@ while True:
         print(f"Statistics:\nSeats = {seats}\nTotal revenie = {total_revenue}")
 
     elif choice == "3":
-        print("Clossing box office")
+        print("Clossing box office.")
         break
     else:
-        print("Incorrect, enter only 1, 2, 3 ")
+        print("Incorrect! enter only 1, 2, 3 ")
